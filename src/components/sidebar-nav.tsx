@@ -39,7 +39,7 @@ export function SidebarNav() {
           <h2 className="text-lg font-semibold tracking-tight text-primary">GradeCentral</h2>
         </div>
       </SidebarHeader>
-      <SidebarContent className="justify-center">
+      <SidebarContent>
         <SidebarMenu>
           {navItems.map((item) => (
             <SidebarMenuItem key={item.href}>
