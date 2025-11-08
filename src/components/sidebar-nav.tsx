@@ -31,7 +31,7 @@ export function SidebarNav() {
 
   return (
     <>
-      <SidebarHeader className="hidden md:flex items-center gap-2 justify-center">
+      <SidebarHeader className="hidden md:flex items-center gap-2">
         <div className="flex-shrink-0 bg-primary text-primary-foreground p-2 rounded-lg">
           <GraduationCap className="w-6 h-6" />
         </div>
