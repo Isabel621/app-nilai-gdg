@@ -11,6 +11,7 @@ import {
   SidebarMenuButton,
   SidebarFooter,
   SidebarTrigger,
+  SidebarContent,
 } from "@/components/ui/sidebar";
 import { useSidebar } from "@/components/ui/sidebar";
 
@@ -38,22 +39,24 @@ export function SidebarNav() {
           <h2 className="text-lg font-semibold tracking-tight text-primary">GradeCentral</h2>
         </div>
       </SidebarHeader>
-      <SidebarMenu className="flex-1">
-        {navItems.map((item) => (
-          <SidebarMenuItem key={item.href}>
-            <SidebarMenuButton
-              asChild
-              isActive={isActive(item.href)}
-              tooltip={item.label}
-            >
-              <Link href={item.href}>
-                <item.icon />
-                <span>{item.label}</span>
-              </Link>
-            </SidebarMenuButton>
-          </SidebarMenuItem>
-        ))}
-      </SidebarMenu>
+      <SidebarContent className="justify-center">
+        <SidebarMenu>
+          {navItems.map((item) => (
+            <SidebarMenuItem key={item.href}>
+              <SidebarMenuButton
+                asChild
+                isActive={isActive(item.href)}
+                tooltip={item.label}
+              >
+                <Link href={item.href}>
+                  <item.icon />
+                  <span>{item.label}</span>
+                </Link>
+              </SidebarMenuButton>
+            </SidebarMenuItem>
+          ))}
+        </SidebarMenu>
+      </SidebarContent>
       <SidebarFooter className="hidden md:flex">
         {state === "expanded" && (
             <div className="w-full text-center text-xs text-muted-foreground">
