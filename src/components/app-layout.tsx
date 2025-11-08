@@ -12,11 +12,13 @@ export function AppLayout({ children }: { children: React.ReactNode }) {
           <SidebarNav />
         </Sidebar>
         <SidebarInset>
-            <div className="p-4 md:p-6">
+            <div className="flex justify-center p-4 md:p-6">
+              <div className="w-full max-w-4xl">
                 <div className="md:hidden pb-4">
                     <SidebarTrigger />
                 </div>
                 {children}
+              </div>
             </div>
         </SidebarInset>
       </div>
